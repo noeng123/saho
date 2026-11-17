@@ -84,7 +84,7 @@ const sales = [
       <!-- Header -->
       <header class="topbar">
         <div>
-          <h2>{{ activeMenu }}</h2>
+          <h2>Product Management</h2>
           <p>Welcome back! Here's your shop overview.</p>
         </div>
         <div class="top-actions">
