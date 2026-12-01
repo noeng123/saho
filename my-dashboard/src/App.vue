@@ -1,4 +1,4 @@
- <script setup>
+<script setup>
 import { ref } from 'vue'
 
 const activeMenu = ref('Dashboard')
@@ -71,7 +71,7 @@ const sales = [
         <div class="profile">
           <div class="avatar">A</div>
           <div>
-            <strong>Admin</strong>
+            <strong>admin</strong>
             <small>Administrator</small>
           </div>
         </div>
@@ -84,7 +84,7 @@ const sales = [
       <!-- Header -->
       <header class="topbar">
         <div>
-          <h2>{{ activeMenu }}</h2>
+          <h2>Product Management</h2>
           <p>Welcome back! Here's your shop overview.</p>
         </div>
         <div class="top-actions">
